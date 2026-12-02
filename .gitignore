@@ -1,0 +1,23 @@
+# Dataset, training outputs และไฟล์ที่สร้างระหว่างรัน
+workspace/
+runs/
+datasets/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment และ secrets
+.env
+.env.*
