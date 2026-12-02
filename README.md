@@ -43,9 +43,11 @@ Four experiments were conducted by the team:
 
 All experiments used the same test sets: original and synthetic low-light images.
 
+Note: E4 used oriented bounding boxes (OBB), while E1–E3 used horizontal bounding boxes (HBB). Therefore, E4 results should not be directly compared with HBB experiments.
+
 ## Results
 
-The following results are from the team's test-set evaluation.
+The following table focuses on E2 and E3, which are the main experiments discussed in my contribution. Results are from the team's test-set evaluation.
 
 | Experiment | Test Set | Precision | Recall | mAP50 | mAP50-95 |
 |---|---|---:|---:|---:|---:|
@@ -58,7 +60,16 @@ The following results are from the team's test-set evaluation.
 
 - Models trained only on original images showed reduced performance under low-light conditions.
 - Adding synthetic low-light images improved E3's performance on the low-light test set.
-- E2 to E3 provides a direct comparison of the effect of synthetic low-light training.
+- E3 improved low-light mAP50–95 from 0.088 to 0.177 compared with E2, while performance on the original test set remained similar (0.205 vs. 0.199).
+- E2 and E3 provide a direct comparison of the effect of synthetic low-light training.
+
+### Visual Results
+
+**Original vs. Synthetic Low-Light Predictions**
+
+Comparison of YOLO11 predictions on paired original and synthetic low-light test frames.
+
+![Original vs. Low-light Predictions](assets/sample_predictions/original_vs_lowlight_predictions.png)
 
 ## My Contribution
 
@@ -71,7 +82,7 @@ As a member of the five-person project team, I was responsible for:
 ## Limitations
 
 - The test set contained 201 images.
-- Synthetic low-light images were used instead of real nighttime images.
+- Synthetic low-light images were used instead of real nighttime images and may not fully represent real-world nighttime conditions.
 - Each experiment was trained once, so small performance differences should be interpreted cautiously.
 - The results may not generalize to different roads, cameras, or real-world nighttime conditions.
 
