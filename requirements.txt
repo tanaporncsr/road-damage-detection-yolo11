@@ -1,0 +1,8 @@
+ultralytics
+kagglehub
+pandas
+matplotlib
+pyyaml
+numpy
+pillow
+opencv-python
