@@ -1,4 +1,4 @@
-# Road Damage Detection with YOLO11 under Normal Low-light Conditions
+# Road Damage Detection with YOLO11 under Normal and Low-light Conditions
 
 A team project exploring road damage detection under normal and synthetic low-light conditions using YOLO11.
 
